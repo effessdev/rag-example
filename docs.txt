@@ -1,0 +1,4 @@
+RAG stands for Retrieval Augmented Generation.
+It improves LLM responses using external knowledge.
+FAISS is a similarity search library.
+Embeddings convert text into vectors.
